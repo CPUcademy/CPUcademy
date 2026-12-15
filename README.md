@@ -1,6 +1,6 @@
 ## Hello There 💫⚔️
 
-⚡ I'm a professional Software Developer.  
+⚡ I'm a professional Software Engineer.  
 👀 I’m interested in electronics and photography.
 
 ### 🛠️ Tech Stack
