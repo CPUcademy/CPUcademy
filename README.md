@@ -6,6 +6,8 @@
 
 👀 I am interested in electronics and photography.
 
+🏆 Explory 2025 Competition Finalist
+
 ### 🛠️ Tech Stack
 
 <p align="left">
