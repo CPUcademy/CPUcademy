@@ -1,8 +1,10 @@
 ## Hello There 💫⚔️
 
 ⚡ I'm a professional Software Engineer.
+
 🛠️ I enjoy building practical and creative projects that help me and the people around me.
-📷 I am interested in electronics and photography.
+
+👀 I am interested in electronics and photography.
 
 ### 🛠️ Tech Stack
 
